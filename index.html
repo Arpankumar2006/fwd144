@@ -217,23 +217,6 @@
                             </div>
                         </div>
                         <div class="form-group">
-                            <label>Photo of the issue (optional)</label>
-                            <div class="image-upload-actions">
-                                <button type="button" class="secondary-button" id="upload-image-button">Upload an image</button>
-                                <input class="visually-hidden-input" type="file" id="req-image" accept="image/*" tabindex="-1">
-                                <button type="button" class="secondary-button" id="capture-image-button">Take a photo</button>
-                                <input class="visually-hidden-input" type="file" id="req-camera" accept="image/*" capture="environment" tabindex="-1">
-                            </div>
-                            <small class="muted">Use your camera on a phone or choose an image from your device. Images are resized before saving.</small>
-                            <div class="image-preview" id="request-image-preview" hidden>
-                                <img id="request-image-thumbnail" alt="Preview of the attached issue photo">
-                                <div>
-                                    <span id="request-image-name" class="muted"></span>
-                                    <button type="button" class="secondary-button" id="remove-image-button">Remove image</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="form-group">
                             <label for="req-desc">Describe the issue (maximum 200 words)</label>
                             <textarea id="req-desc" rows="5" placeholder="Describe the issue and when it occurs..." required></textarea>
                             <small class="muted"><span id="word-count">0</span>/200 words</small>
@@ -249,29 +232,6 @@
                 </section>
 
                 <section id="admin-panel" hidden>
-                    <div class="admin-controls" aria-label="Request sorting and filters">
-                        <div class="form-group">
-                            <label for="admin-sort">Sort requests</label>
-                            <select id="admin-sort">
-                                <option value="oldest">Oldest to newest</option>
-                                <option value="newest">Newest to oldest</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="admin-block-filter">Filter by block</label>
-                            <select id="admin-block-filter">
-                                <option value="">All blocks</option>
-                                <option value="A">Block A</option>
-                                <option value="B">Block B</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="admin-tower-filter">Filter by tower</label>
-                            <select id="admin-tower-filter" disabled>
-                                <option value="">All towers</option>
-                            </select>
-                        </div>
-                    </div>
                     <h3>Pending requests</h3>
                     <div id="admin-pending" class="request-list"></div>
                     <div class="section-divider">
